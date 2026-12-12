@@ -20,6 +20,7 @@ ABSI,Absci Corporation,Healthcare,Biotechnology
 ABT,Abbott Laboratories,Healthcare,Medical Devices
 ABVX,ABIVAX Société Anonyme,Healthcare,Biotechnology
 ACAD,Acadia Pharmaceuticals Inc.,Healthcare,Biotechnology
+ACEL,"Accel Entertainment, Inc.",Consumer Cyclical,Gambling
 ACGL,Arch Capital Group Ltd.,Financial Services,Insurance - Diversified
 ACHC,"Acadia Healthcare Company, Inc.",Healthcare,Medical Care Facilities
 ACI,"Albertsons Companies, Inc.",Consumer Defensive,Grocery Stores
@@ -34,7 +35,7 @@ ADBE,Adobe Inc.,Technology,Software - Application
 ADC,Agree Realty Corporation,Real Estate,REIT - Retail
 ADEA,Adeia Inc.,Technology,Software - Application
 ADI,"Analog Devices, Inc.",Technology,Semiconductors
-ADIG,ADI Global Distribution Inc.,Technology,Computer Hardware
+ADIG,ADI Global Distribution Inc,Technology,Computer Hardware
 ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products
 ADMA,"ADMA Biologics, Inc.",Healthcare,Biotechnology
 ADNT,Adient plc,Consumer Cyclical,Auto Parts
@@ -52,7 +53,6 @@ AEM,Agnico Eagle Mines Limited,Basic Materials,Gold
 AEO,"American Eagle Outfitters, Inc.",Consumer Cyclical,Apparel Retail
 AEP,"American Electric Power Company, Inc.",Utilities,Utilities - Regulated Electric
 AER,AerCap Holdings N.V.,Industrials,Rental & Leasing Services
-AERO,"Grupo Aeromexico, S.A.B. de C.V",Industrials,Airlines
 AESI,Atlas Energy Solutions Inc.,Energy,Oil & Gas Equipment & Services
 AEVA,"Aeva Technologies, Inc.",Technology,Software - Infrastructure
 AFG,"American Financial Group, Inc.",Financial Services,Insurance - Property & Casualty
@@ -60,7 +60,6 @@ AFL,Aflac Incorporated,Financial Services,Insurance - Life
 AFRM,"Affirm Holdings, Inc.",Financial Services,Credit Services
 AG,First Majestic Silver Corp.,Basic Materials,Silver
 AGCO,AGCO Corporation,Industrials,Farm & Heavy Construction Machinery
-AGEN,Agenus Inc.,Healthcare,Biotechnology
 AGI,Alamos Gold Inc.,Basic Materials,Gold
 AGIO,"Agios Pharmaceuticals, Inc.",Healthcare,Biotechnology
 AGL,"agilon health, inc.",Healthcare,Medical Care Facilities
@@ -73,7 +72,6 @@ AGX,"Argan, Inc.",Industrials,Engineering & Construction
 AGYS,"Agilysys, Inc.",Technology,Software - Application
 AHCO,AdaptHealth Corp.,Healthcare,Medical Devices
 AHR,"American Healthcare REIT, Inc.",Real Estate,REIT - Healthcare Facilities
-AI,"C3.ai, Inc.",Technology,Software - Infrastructure
 AIG,"American International Group, Inc.",Financial Services,Insurance - Diversified
 AII,"American Integrity Insurance Group, Inc.",Financial Services,Insurance - Property & Casualty
 AIN,Albany International Corp.,Consumer Cyclical,Textile Manufacturing
@@ -114,7 +112,6 @@ AMAT,"Applied Materials, Inc.",Technology,Semiconductor Equipment & Materials
 AMBA,"Ambarella, Inc.",Technology,Semiconductor Equipment & Materials
 AMBQ,"Ambiq Micro, Inc.",Technology,Semiconductors
 AMCR,Amcor plc,Consumer Cyclical,Packaging & Containers
-AMCX,AMC Global Media Inc.,Communication Services,Entertainment
 AMD,"Advanced Micro Devices, Inc.",Technology,Semiconductors
 AME,"AMETEK, Inc.",Industrials,Specialty Industrial Machinery
 AMG,"Affiliated Managers Group, Inc.",Financial Services,Asset Management
@@ -196,7 +193,6 @@ ASH,Ashland Inc.,Basic Materials,Specialty Chemicals
 ASML,ASML Holding N.V.,Technology,Semiconductor Equipment & Materials
 ASND,Ascendis Pharma A/S,Healthcare,Biotechnology
 ASO,"Academy Sports and Outdoors, Inc.",Consumer Cyclical,Specialty Retail
-ASPN,"Aspen Aerogels, Inc.",Basic Materials,Specialty Chemicals
 ASR,"Grupo Aeroportuario del Sureste, S. A. B",Industrials,Airports & Air Services
 ASST,"Strive, Inc.",Financial Services,Asset Management
 ASTE,"Astec Industries, Inc.",Industrials,Farm & Heavy Construction Machinery
@@ -348,7 +344,7 @@ BMNR,"Bitmine Immersion Technologies, Inc.",Financial Services,Capital Markets
 BMO,Bank of Montreal,Financial Services,Banks - Diversified
 BMRN,BioMarin Pharmaceutical Inc.,Healthcare,Biotechnology
 BMY,Bristol-Myers Squibb Company,Healthcare,Drug Manufacturers - General
-BN,Brookfield Corporation,Financial Services,Asset Management
+BN,Brookfield Corporation Ltd.,Financial Services,Asset Management
 BNL,"Broadstone Net Lease, Inc.",Real Estate,REIT - Diversified
 BNS,The Bank of Nova Scotia,Financial Services,Banks - Diversified
 BNTX,BioNTech SE,Healthcare,Biotechnology
@@ -377,7 +373,6 @@ BSM,"Black Stone Minerals, L.P.",Energy,Oil & Gas E&P
 BSP,Bending Spoons S.p.A.,Technology,Software - Application
 BSX,Boston Scientific Corporation,Healthcare,Medical Devices
 BSY,"Bentley Systems, Incorporated",Technology,Software - Application
-BTG,B2Gold Corp.,Basic Materials,Gold
 BTI,British American Tobacco p.l.c.,Consumer Defensive,Tobacco
 BTSG,"BrightSpring Health Services, Inc.",Healthcare,Health Information Services
 BTU,Peabody Energy Corporation,Energy,Thermal Coal
@@ -444,6 +439,7 @@ CCJ,Cameco Corporation,Energy,Uranium
 CCK,"Crown Holdings, Inc.",Consumer Cyclical,Packaging & Containers
 CCL,Carnival Corporation Ltd.,Consumer Cyclical,Travel Services
 CCS,"Century Communities, Inc.",Real Estate,Real Estate - Development
+CCSI,"Consensus Cloud Solutions, Inc.",Technology,Software - Infrastructure
 CDE,"Coeur Mining, Inc.",Basic Materials,Gold
 CDNA,"CareDx, Inc.",Healthcare,Diagnostics & Research
 CDNS,"Cadence Design Systems, Inc.",Technology,Software - Application
@@ -461,7 +457,6 @@ CENX,Century Aluminum Company,Basic Materials,Aluminum
 CERT,"Certara, Inc.",Healthcare,Health Information Services
 CEVA,"CEVA, Inc.",Technology,Semiconductors
 CF,"CF Industries Holdings, Inc.",Basic Materials,Agricultural Inputs
-CFFI,C&F Financial Corporation,Financial Services,Banks - Regional
 CFFN,"Capitol Federal Financial, Inc.",Financial Services,Banks - Regional
 CFG,"Citizens Financial Group, Inc.",Financial Services,Banks - Regional
 CFR,"Cullen/Frost Bankers, Inc.",Financial Services,Banks - Regional
@@ -705,12 +700,12 @@ DOW,Dow Inc.,Basic Materials,Chemicals
 DOX,Amdocs Limited,Technology,Software - Infrastructure
 DPC,DPC Holdings PLC,Industrials,Aerospace & Defense
 DPZ,"Domino's Pizza, Inc.",Consumer Cyclical,Restaurants
-DQ,Daqo New Energy Corp.,Technology,Semiconductor Equipment & Materials
 DRD,DRDGOLD Limited,Basic Materials,Gold
 DRH,DiamondRock Hospitality Company,Real Estate,REIT - Hotel & Motel
 DRI,"Darden Restaurants, Inc.",Consumer Cyclical,Restaurants
 DRS,"Leonardo DRS, Inc.",Industrials,Aerospace & Defense
 DRTS,Alpha Tau Medical Ltd.,Healthcare,Biotechnology
+DRUG,Bright Minds Biosciences Inc.,Healthcare,Biotechnology
 DRVN,Driven Brands Holdings Inc.,Consumer Cyclical,Auto & Truck Dealerships
 DSGX,The Descartes Systems Group Inc.,Technology,Software - Application
 DT,"Dynatrace, Inc.",Technology,Software - Application
@@ -780,6 +775,7 @@ ENSG,"The Ensign Group, Inc.",Healthcare,Medical Care Facilities
 ENTG,"Entegris, Inc.",Technology,Semiconductor Equipment & Materials
 ENVA,"Enova International, Inc.",Financial Services,Credit Services
 EOG,"EOG Resources, Inc.",Energy,Oil & Gas E&P
+EOLS,"Evolus, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic
 EPAC,Enerpac Tool Group Corp.,Industrials,Specialty Industrial Machinery
 EPAM,"EPAM Systems, Inc.",Technology,Information Technology Services
 EPC,Edgewell Personal Care Company,Consumer Defensive,Household & Personal Products
@@ -820,6 +816,7 @@ ETR,Entergy Corporation,Utilities,Utilities - Regulated Electric
 ETSY,"Etsy, Inc.",Consumer Cyclical,Internet Retail
 EVC,Entravision Communications Corporation,Communication Services,Advertising Agencies
 EVER,"EverQuote, Inc.",Communication Services,Internet Content & Information
+EVLV,"Evolv Technologies Holdings, Inc.",Industrials,Security & Protection Services
 EVR,Evercore Inc.,Financial Services,Capital Markets
 EVRG,"Evergy, Inc.",Utilities,Utilities - Regulated Electric
 EVTC,"EVERTEC, Inc.",Technology,Software - Infrastructure
@@ -983,7 +980,6 @@ GIC,Global Industrial Company,Industrials,Industrial Distribution
 GIII,"G-III Apparel Group, Ltd.",Consumer Cyclical,Apparel Manufacturing
 GIL,Gildan Activewear Inc.,Consumer Cyclical,Apparel Manufacturing
 GILD,"Gilead Sciences, Inc.",Healthcare,Drug Manufacturers - General
-GILT,Gilat Satellite Networks Ltd.,Technology,Communication Equipment
 GIS,"General Mills, Inc.",Consumer Defensive,Packaged Foods
 GKOS,Glaukos Corporation,Healthcare,Medical Devices
 GL,Globe Life Inc.,Financial Services,Insurance - Life
@@ -1028,7 +1024,6 @@ GRDN,"Guardian Pharmacy Services, Inc.",Healthcare,Medical Care Facilities
 GRFS,"Grifols, S.A.",Healthcare,Drug Manufacturers - General
 GRMN,Garmin Ltd.,Technology,Scientific & Technical Instruments
 GRND,Grindr Inc.,Technology,Software - Application
-GRNT,"Granite Ridge Resources, Inc.",Energy,Oil & Gas E&P
 GRPN,"Groupon, Inc.",Communication Services,Internet Content & Information
 GS,"The Goldman Sachs Group, Inc.",Financial Services,Capital Markets
 GSAT,"Globalstar, Inc.",Communication Services,Telecom Services
@@ -1151,12 +1146,12 @@ HZN,Bright Horizon Energy Corporation,Utilities,Utilities - Regulated Gas
 IAG,IAMGOLD Corporation,Basic Materials,Gold
 IART,Integra LifeSciences Holdings Corporatio,Healthcare,Medical Devices
 IBCP,Independent Bank Corporation,Financial Services,Banks - Regional
+IBEX,IBEX Limited,Technology,Information Technology Services
 IBKR,"Interactive Brokers Group, Inc.",Financial Services,Capital Markets
 IBM,International Business Machines Corporat,Technology,Information Technology Services
 IBN,ICICI Bank Limited,Financial Services,Banks - Regional
 IBOC,International Bancshares Corporation,Financial Services,Banks - Regional
 IBP,"Installed Building Products, Inc.",Consumer Cyclical,Residential Construction
-IBRX,"ImmunityBio, Inc.",Healthcare,Biotechnology
 IBTA,"Ibotta, Inc.",Technology,Software - Application
 ICE,"Intercontinental Exchange, Inc.",Financial Services,Financial Data & Stock Exchanges
 ICFI,"ICF International, Inc.",Industrials,Consulting Services
@@ -1214,9 +1209,9 @@ IOVA,"Iovance Biotherapeutics, Inc.",Healthcare,Biotechnology
 IP,International Paper Company,Consumer Cyclical,Packaging & Containers
 IPAR,"Interparfums, Inc.",Consumer Defensive,Household & Personal Products
 IPGP,IPG Photonics Corporation,Technology,Semiconductor Equipment & Materials
-IPI,"Intrepid Potash, Inc.",Basic Materials,Agricultural Inputs
 IQV,IQVIA Holdings Inc.,Healthcare,Diagnostics & Research
 IR,Ingersoll Rand Inc.,Industrials,Specialty Industrial Machinery
+IRD,"Opus Genetics, Inc.",Healthcare,Biotechnology
 IRDM,Iridium Communications Inc.,Communication Services,Telecom Services
 IREN,IREN Limited,Financial Services,Capital Markets
 IRM,Iron Mountain Incorporated,Real Estate,REIT - Specialty
@@ -1229,7 +1224,6 @@ ISRG,"Intuitive Surgical, Inc.",Healthcare,Medical Instruments & Supplies
 IT,"Gartner, Inc.",Technology,Information Technology Services
 ITIC,Investors Title Company,Financial Services,Insurance - Specialty
 ITRI,"Itron, Inc.",Technology,Scientific & Technical Instruments
-ITRN,Ituran Location and Control Ltd.,Technology,Scientific & Technical Instruments
 ITT,ITT Inc.,Industrials,Specialty Industrial Machinery
 ITW,Illinois Tool Works Inc.,Industrials,Specialty Industrial Machinery
 IVR,Invesco Mortgage Capital Inc.,Real Estate,REIT - Mortgage
@@ -1305,7 +1299,6 @@ KODK,Eastman Kodak Company,Industrials,Specialty Business Services
 KOP,Koppers Holdings Inc.,Basic Materials,Specialty Chemicals
 KR,The Kroger Co.,Consumer Defensive,Grocery Stores
 KRC,Kilroy Realty Corporation,Real Estate,REIT - Office
-KREF,KKR Real Estate Finance Trust Inc.,Real Estate,REIT - Mortgage
 KRG,Kite Realty Group Trust,Real Estate,REIT - Retail
 KRMN,Karman Holdings Inc.,Industrials,Aerospace & Defense
 KRNT,Kornit Digital Ltd.,Industrials,Specialty Industrial Machinery
@@ -1408,7 +1401,6 @@ LW,"Lamb Weston Holdings, Inc.",Consumer Defensive,Packaged Foods
 LXU,"LSB Industries, Inc.",Basic Materials,Chemicals
 LYB,LyondellBasell Industries N.V.,Basic Materials,Specialty Chemicals
 LYFT,"Lyft, Inc.",Technology,Software - Application
-LYNX,Lyntris Inc.,Industrials,Aerospace & Defense
 LYTS,LSI Industries Inc.,Industrials,Business Equipment & Supplies
 LYV,"Live Nation Entertainment, Inc.",Communication Services,Entertainment
 LZB,La-Z-Boy Incorporated,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
@@ -1424,7 +1416,6 @@ MANE,"Veradermics, Incorporated",Healthcare,Biotechnology
 MANH,"Manhattan Associates, Inc.",Technology,Software - Application
 MANU,Manchester,Communication Services,Entertainment
 MAR,"Marriott International, Inc.",Consumer Cyclical,Lodging
-MARA,"MARA Holdings, Inc.",Financial Services,Capital Markets
 MAS,Masco Corporation,Industrials,Building Products & Equipment
 MAT,"Mattel, Inc.",Consumer Cyclical,Leisure
 MATW,Matthews International Corporation,Industrials,Conglomerates
@@ -1455,9 +1446,7 @@ MDLN,Medline Inc.,Healthcare,Medical Instruments & Supplies
 MDLZ,"Mondelez International, Inc.",Consumer Defensive,Confectioners
 MDT,Medtronic plc,Healthcare,Medical Devices
 MDU,"MDU Resources Group, Inc.",Utilities,Utilities - Regulated Gas
-MEC,"Mayville Engineering Company, Inc.",Industrials,Metal Fabrication
 MEDP,"Medpace Holdings, Inc.",Healthcare,Diagnostics & Research
-MEI,"Methode Electronics, Inc.",Technology,Electronic Components
 MELI,"MercadoLibre, Inc.",Consumer Cyclical,Internet Retail
 MEOH,Methanex Corporation,Basic Materials,Chemicals
 MET,"MetLife, Inc.",Financial Services,Insurance - Life
@@ -1495,6 +1484,7 @@ MLM,"Martin Marietta Materials, Inc.",Basic Materials,Building Materials
 MLTX,MoonLake Immunotherapeutics,Healthcare,Biotechnology
 MLYS,"Mineralys Therapeutics, Inc.",Healthcare,Biotechnology
 MMED,"MiniMed Group, Inc.",Healthcare,Medical Instruments & Supplies
+MMI,"Marcus & Millichap, Inc.",Real Estate,Real Estate Services
 MMM,3M Company,Industrials,Conglomerates
 MMS,"Maximus, Inc.",Industrials,Specialty Business Services
 MMSI,"Merit Medical Systems, Inc.",Healthcare,Medical Instruments & Supplies
@@ -1590,7 +1580,6 @@ NEXA,Nexa Resources S.A.,Basic Materials,Other Industrial Metals & Mining
 NEXT,NextDecade Corporation,Energy,Oil & Gas Equipment & Services
 NFG,National Fuel Gas Company,Energy,Oil & Gas Integrated
 NFLX,"Netflix, Inc.",Communication Services,Entertainment
-NG,NovaGold Resources Inc.,Basic Materials,Gold
 NGG,National Grid plc,Utilities,Utilities - Regulated Electric
 NGNE,Neurogene Inc.,Healthcare,Biotechnology
 NGVT,Ingevity Corporation,Basic Materials,Specialty Chemicals
@@ -1604,7 +1593,6 @@ NIQ,NIQ Global Intelligence plc,Unknown,Unknown
 NJR,New Jersey Resources Corporation,Utilities,Utilities - Regulated Gas
 NKE,"NIKE, Inc.",Consumer Cyclical,Footwear & Accessories
 NKTR,Nektar Therapeutics,Healthcare,Biotechnology
-NLST,"Netlist, Inc.",Technology,Electronics & Computer Distribution
 NLY,"Annaly Capital Management, Inc.",Real Estate,REIT - Mortgage
 NMAX,"Newsmax, Inc.",Communication Services,Broadcasting
 NMIH,"NMI Holdings, Inc.",Financial Services,Insurance - Specialty
@@ -1646,7 +1634,6 @@ NTRS,Northern Trust Corporation,Financial Services,Asset Management
 NTSK,"Netskope, Inc.",Technology,Software - Infrastructure
 NTST,NETSTREIT Corp.,Real Estate,REIT - Retail
 NU,Nu Holdings Ltd.,Financial Services,Banks - Regional
-NUAI,"New Era Energy & Digital, Inc.",Technology,Software - Infrastructure
 NUE,Nucor Corporation,Basic Materials,Steel
 NUTX,Nutex Health Inc.,Healthcare,Medical Care Facilities
 NUVB,Nuvation Bio Inc.,Healthcare,Biotechnology
@@ -1654,7 +1641,7 @@ NVAX,"Novavax, Inc.",Healthcare,Biotechnology
 NVCR,NovoCure Limited,Healthcare,Medical Devices
 NVDA,NVIDIA Corporation,Technology,Semiconductors
 NVEC,NVE Corporation,Technology,Semiconductors
-NVGS,Navigator Holdings Ltd.,Energy,Oil & Gas Midstream
+NVGS,Navigator Gas plc,Energy,Oil & Gas Midstream
 NVMI,Nova Ltd.,Technology,Semiconductor Equipment & Materials
 NVO,Novo Nordisk A/S,Healthcare,Drug Manufacturers - General
 NVR,"NVR, Inc.",Consumer Cyclical,Residential Construction
@@ -1678,7 +1665,6 @@ NXST,"Nexstar Media Group, Inc.",Communication Services,Broadcasting
 NXT,Nextpower Inc.,Technology,Solar
 NYT,The New York Times Company,Communication Services,Publishing
 O,Realty Income Corporation,Real Estate,REIT - Retail
-OABI,"OmniAb, Inc.",Healthcare,Biotechnology
 OBDC,Blue Owl Capital Corporation,Financial Services,Asset Management
 OBE,Obsidian Energy Ltd.,Energy,Oil & Gas E&P
 OBK,"Origin Bancorp, Inc.",Financial Services,Banks - Regional
@@ -1695,7 +1681,6 @@ OFG,OFG Bancorp,Financial Services,Banks - Regional
 OFRM,"Once Upon A Farm, PBC",Consumer Defensive,Packaged Foods
 OGC,OceanaGold Corporation,Basic Materials,Gold
 OGE,OGE Energy Corp.,Utilities,Utilities - Regulated Electric
-OGN,Organon & Co.,Healthcare,Drug Manufacturers - General
 OGS,"ONE Gas, Inc.",Utilities,Utilities - Regulated Gas
 OHI,"Omega Healthcare Investors, Inc.",Real Estate,REIT - Healthcare Facilities
 OII,"Oceaneering International, Inc.",Energy,Oil & Gas Equipment & Services
@@ -1727,6 +1712,7 @@ OPRT,Oportun Financial Corporation,Financial Services,Credit Services
 OPY,Oppenheimer Holdings Inc.,Financial Services,Capital Markets
 OR,OR Royalties Inc.,Basic Materials,Gold
 ORA,"Ormat Technologies, Inc.",Utilities,Utilities - Renewable
+ORC,"Orchid Island Capital, Inc.",Real Estate,REIT - Mortgage
 ORCL,Oracle Corporation,Technology,Software - Infrastructure
 ORI,Old Republic International Corporation,Financial Services,Insurance - Property & Casualty
 ORIC,"ORIC Pharmaceuticals, Inc.",Healthcare,Biotechnology
@@ -1823,7 +1809,6 @@ PINS,"Pinterest, Inc.",Communication Services,Internet Content & Information
 PIPR,Piper Sandler Companies,Financial Services,Capital Markets
 PJT,PJT Partners Inc.,Financial Services,Capital Markets
 PK,Park Hotels & Resorts Inc.,Real Estate,REIT - Hotel & Motel
-PKE,Park Aerospace Corp.,Industrials,Aerospace & Defense
 PKG,Packaging Corporation of America,Consumer Cyclical,Packaging & Containers
 PKX,POSCO Holdings Inc.,Basic Materials,Steel
 PL,Planet Labs PBC,Industrials,Aerospace & Defense
@@ -2041,7 +2026,6 @@ SBGI,"Sinclair, Inc.",Communication Services,Broadcasting
 SBH,"Sally Beauty Holdings, Inc.",Consumer Cyclical,Specialty Retail
 SBLK,Star Bulk Carriers Corp.,Industrials,Marine Shipping
 SBRA,"Sabra Health Care REIT, Inc.",Real Estate,REIT - Healthcare Facilities
-SBS,Companhia de Saneamento Básico do Estado,Utilities,Utilities - Regulated Water
 SBSW,Sibanye Stillwater Limited,Basic Materials,Other Precious Metals & Mining
 SBUX,Starbucks Corporation,Consumer Cyclical,Restaurants
 SCCO,Southern Copper Corporation,Basic Materials,Copper
@@ -2050,12 +2034,10 @@ SCHW,The Charles Schwab Corporation,Financial Services,Capital Markets
 SCI,Service Corporation International,Consumer Cyclical,Personal Services
 SCL,Stepan Company,Basic Materials,Specialty Chemicals
 SCSC,"ScanSource, Inc.",Technology,Electronics & Computer Distribution
-SCTX,Scribe Therapeutics Inc.,Healthcare,Biotechnology
 SDGR,"Schrödinger, Inc.",Healthcare,Health Information Services
 SDRL,Seadrill Limited,Energy,Oil & Gas Drilling
 SE,Sea Limited,Consumer Cyclical,Internet Retail
 SEB,Seaboard Corporation,Industrials,Conglomerates
-SECZ,Securitize Corp.,Technology,Software - Application
 SEDG,"SolarEdge Technologies, Inc.",Technology,Solar
 SEI,"Solaris Energy Infrastructure, Inc.",Energy,Oil & Gas Equipment & Services
 SEIC,SEI Investments Company,Financial Services,Asset Management
@@ -2116,7 +2098,6 @@ SLVM,Sylvamo Corporation,Basic Materials,Paper & Paper Products
 SM,SM Energy Company,Energy,Oil & Gas E&P
 SMA,"SmartStop Self Storage REIT, Inc.",Real Estate,REIT - Industrial
 SMBC,"Southern Missouri Bancorp, Inc.",Financial Services,Banks - Regional
-SMBK,"SmartFinancial, Inc.",Financial Services,Banks - Regional
 SMCI,"Super Micro Computer, Inc.",Technology,Computer Hardware
 SMFG,"Sumitomo Mitsui Financial Group, Inc.",Financial Services,Banks - Diversified
 SMG,The Scotts Miracle-Gro Company,Basic Materials,Agricultural Inputs
@@ -2186,9 +2167,8 @@ STNG,Scorpio Tankers Inc.,Energy,Oil & Gas Midstream
 STOK,"Stoke Therapeutics, Inc.",Healthcare,Biotechnology
 STRA,"Strategic Education, Inc.",Consumer Defensive,Education & Training Services
 STRL,"Sterling Infrastructure, Inc.",Industrials,Engineering & Construction
-STRZ,Starz Entertainment Corp.,Communication Services,Entertainment
 STT,State Street Corporation,Financial Services,Asset Management
-STTK,"Shattuck Labs, Inc.",Healthcare,Biotechnology
+STUB,"StubHub Holdings, Inc.",Communication Services,Internet Content & Information
 STVN,Stevanato Group S.p.A.,Healthcare,Medical Instruments & Supplies
 STWD,"Starwood Property Trust, Inc.",Real Estate,REIT - Mortgage
 STX,Seagate Technology Holdings plc,Technology,Computer Hardware
@@ -2200,7 +2180,6 @@ SUNB,"Sunbelt Rentals Holdings, Inc.",Industrials,Rental & Leasing Services
 SUNC,SunocoCorp LLC,Energy,Oil & Gas Midstream
 SUPN,"Supernus, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic
 SUZ,Suzano S.A.,Basic Materials,Paper & Paper Products
-SVC,Service Properties Trust,Real Estate,REIT - Hotel & Motel
 SVM,Silvercorp Metals Inc.,Basic Materials,Silver
 SVV,"Savers Value Village, Inc.",Consumer Cyclical,Specialty Retail
 SW,Smurfit Westrock Plc,Consumer Cyclical,Packaging & Containers
@@ -2228,8 +2207,8 @@ TAP,Molson Coors Beverage Company,Consumer Defensive,Beverages - Brewers
 TARS,"Tarsus Pharmaceuticals, Inc.",Healthcare,Biotechnology
 TBBB,BBB Foods Inc.,Consumer Defensive,Discount Stores
 TBBK,"The Bancorp, Inc.",Financial Services,Banks - Regional
-TBN,Tamboran Resources Corporation,Energy,Oil & Gas E&P
 TCBK,TriCo Bancshares,Financial Services,Banks - Regional
+TCMD,"Tactile Systems Technology, Inc.",Healthcare,Medical Devices
 TCOM,Trip.com Group Limited,Consumer Cyclical,Travel Services
 TD,The Toronto-Dominion Bank,Financial Services,Banks - Diversified
 TDAY,"USA TODAY Co., Inc.",Communication Services,Publishing
@@ -2256,7 +2235,6 @@ TFSL,TFS Financial Corporation,Financial Services,Banks - Regional
 TFX,Teleflex Incorporated,Healthcare,Medical Instruments & Supplies
 TGB,Trekor Metals Limited,Basic Materials,Copper
 TGLS,Tecnoglass Holdings Inc.,Basic Materials,Building Materials
-TGS,Transportadora de Gas del Sur S.A.,Energy,Oil & Gas Integrated
 TGT,Target Corporation,Consumer Defensive,Discount Stores
 TGTX,"TG Therapeutics, Inc.",Healthcare,Biotechnology
 TH,Target Hospitality Corp.,Industrials,Specialty Business Services
@@ -2437,8 +2415,8 @@ VLTO,Veralto Corporation,Industrials,Pollution & Treatment Controls
 VLY,Valley National Bancorp,Financial Services,Banks - Regional
 VMC,Vulcan Materials Company,Basic Materials,Building Materials
 VMI,"Valmont Industries, Inc.",Industrials,Conglomerates
-VMRK,Vivmark Residential,Real Estate,REIT - Residential
-VNO,Vornado Realty Trust,Real Estate,REIT - Office
+VMRK,"AvalonBay Communities, Inc.",Real Estate,REIT - Residential
+VNO,Vornado Realty Trust,Real Estate,REIT - Diversified
 VNOM,"Viper Energy, Inc.",Energy,Oil & Gas Midstream
 VNT,Vontier Corporation,Technology,Scientific & Technical Instruments
 VOD,Vodafone Group Public Limited Company,Communication Services,Telecom Services
@@ -2456,7 +2434,7 @@ VRTS,"Virtus Investment Partners, Inc.",Financial Services,Asset Management
 VRTX,Vertex Pharmaceuticals Incorporated,Healthcare,Biotechnology
 VSAT,"Viasat, Inc.",Technology,Communication Equipment
 VSEC,VSE Corporation,Industrials,Aerospace & Defense
-VSH,"Vishay Intertechnology, Inc.",Technology,Semiconductors
+VSH,"Vishay Intertechnology, Inc.",Technology,Electronic Components
 VSNT,"Versant Media Group, Inc.",Communication Services,Entertainment
 VST,Vistra Corp.,Utilities,Utilities - Independent Power Producers
 VSTM,"Verastem, Inc.",Healthcare,Biotechnology
@@ -2475,10 +2453,13 @@ WAB,Westinghouse Air Brake Technologies Corp,Industrials,Railroads
 WABC,Westamerica Bancorporation,Financial Services,Banks - Regional
 WAFD,"WaFd, Inc.",Financial Services,Banks - Regional
 WAL,Western Alliance Bancorporation,Financial Services,Banks - Regional
+WASH,"Washington Trust Bancorp, Inc.",Financial Services,Banks - Regional
 WAT,Waters Corporation,Healthcare,Diagnostics & Research
 WAY,Waystar Holding Corp.,Healthcare,Health Information Services
+WB,Weibo Corporation,Communication Services,Internet Content & Information
 WBI,WaterBridge Infrastructure LLC,Energy,Oil & Gas Equipment & Services
 WCC,"WESCO International, Inc.",Industrials,Industrial Distribution
+WCCB,West Coast Community Bancorp,Financial Services,Banks - Regional
 WCN,"Waste Connections, Inc.",Industrials,Waste Management
 WD,"Walker & Dunlop, Inc.",Financial Services,Mortgage Finance
 WDAY,"Workday, Inc.",Technology,Software - Application
@@ -2553,7 +2534,7 @@ XENE,Xenon Pharmaceuticals Inc.,Healthcare,Biotechnology
 XERS,"Xeris Biopharma Holdings, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic
 XHR,"Xenia Hotels & Resorts, Inc.",Real Estate,REIT - Hotel & Motel
 XIFR,"XPLR Infrastructure, LP",Utilities,Utilities - Renewable
-XMAX,XMax Inc.,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+XMAX,XMax Inc.,Technology,Software - Infrastructure
 XMTR,"Xometry, Inc.",Industrials,Industrial Distribution
 XNCR,"Xencor, Inc.",Healthcare,Biotechnology
 XOM,ExxonMobil Holdings Corporation,Energy,Oil & Gas Integrated

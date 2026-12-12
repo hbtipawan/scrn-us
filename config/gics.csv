@@ -42,7 +42,6 @@ AEE,Ameren,Utilities,Multi-Utilities,S&P 500
 AEIS,Advanced Energy,Information Technology,Semiconductor Materials & Equipment,S&P MidCap 400
 AEO,American Eagle Outfitters,Consumer Discretionary,Apparel Retail,S&P SmallCap 600
 AEP,American Electric Power,Utilities,Electric Utilities,S&P 500
-AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,S&P 500
 AESI,"Atlas Energy Solutions, Inc.",Energy,Oil & Gas Equipment & Services,S&P SmallCap 600
 AFG,American Financial Group,Financials,Multi-line Insurance,S&P MidCap 400
 AFL,Aflac,Financials,Life & Health Insurance,S&P 500
@@ -125,7 +124,7 @@ ARR,Armour Residential REIT,Real Estate,Mortgage REITs,S&P SmallCap 600
 ARW,Arrow Electronics,Information Technology,Technology Distributors,S&P MidCap 400
 ARWR,Arrowhead Pharmaceuticals,Health Care,Biotechnology,S&P MidCap 400
 ASB,Associated Bank,Financials,Regional Banks,S&P MidCap 400
-ASH,Ashland Global,Materials,Diversified Chemicals,S&P MidCap 400
+ASH,Ashland Inc.[2],Materials,Diversified Chemicals,S&P MidCap 400
 ASO,Academy Sports + Outdoors,Consumer Discretionary,Other Specialty Retail,S&P SmallCap 600
 ASTE,"Astec Industries, Inc.",Industrials,Construction Machinery & Heavy Transportation Equipment,S&P SmallCap 600
 ASTH,"Astrana Health, Inc.",Health Care,Health Care Facilities,S&P SmallCap 600
@@ -149,7 +148,7 @@ AX,"Axos Financial, Inc.",Financials,Regional Banks,S&P SmallCap 600
 AXON,Axon Enterprise,Industrials,Aerospace & Defense,S&P 500
 AXP,American Express,Financials,Consumer Finance,S&P 500
 AXTA,Axalta,Materials,Specialty Chemicals,S&P MidCap 400
-AYI,Acuity Brands,Industrials,Electrical Components & Equipment,S&P MidCap 400
+AYI,Acuity Inc.[3],Industrials,Electrical Components & Equipment,S&P MidCap 400
 AZO,AutoZone,Consumer Discretionary,Automotive Retail,S&P 500
 AZTA,"Azenta, Inc.",Health Care,Life Sciences Tools & Services,S&P SmallCap 600
 AZZ,"AZZ, Inc.",Industrials,Heavy Electrical Equipment,S&P SmallCap 600
@@ -190,7 +189,6 @@ BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&
 BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,S&P 500
 BKU,"BankUnited, Inc.",Financials,Regional Banks,S&P SmallCap 600
 BL,"BlackLine Systems, Inc.",Information Technology,Application Software,S&P SmallCap 600
-BLFS,"BioLife Solutions, Inc.",Health Care,Health Care Supplies,S&P SmallCap 600
 BLK,BlackRock,Financials,Asset Management & Custody Banks,S&P 500
 BLKB,Blackbaud,Information Technology,Application Software,S&P SmallCap 600
 BMI,"Badger Meter, Inc.",Information Technology,Electronic Equipment & Instruments,S&P SmallCap 600
@@ -343,7 +341,7 @@ CRVL,CorVel Corporation,Health Care,Health Care Services,S&P SmallCap 600
 CRWD,CrowdStrike,Information Technology,Systems Software,S&P 500
 CSCO,Cisco,Information Technology,Communications Equipment,S&P 500
 CSGP,CoStar Group,Real Estate,Real Estate Services,S&P 500
-CSL,Carlisle Companies,Industrials,Industrial Conglomerates,S&P MidCap 400
+CSL,Carlisle Companies,Industrials,Building Products[5],S&P MidCap 400
 CSR,Centerspace Trust,Real Estate,Multi-Family Residential REITs,S&P SmallCap 600
 CSW,"CSW Industrials, Inc.",Industrials,Industrial Conglomerates,S&P SmallCap 600
 CSX,CSX Corporation,Industrials,Rail Transportation,S&P 500
@@ -365,8 +363,7 @@ CVS,CVS Health,Health Care,Health Care Services,S&P 500
 CVSA,Covista Inc.,Consumer Discretionary,Education Services,S&P SmallCap 600
 CVX,Chevron Corporation,Energy,Integrated Oil & Gas,S&P 500
 CW,Curtiss-Wright,Industrials,Aerospace & Defense,S&P MidCap 400
-CWEN,"Clearway Energy, Inc. (Class C)",Utilities,Renewable Electricity,S&P SmallCap 600
-CWEN.A,"Clearway Energy, Inc. (Class A)",Utilities,Renewable Electricity,S&P SmallCap 600
+CWEN,"Clearway Energy, Inc.",Utilities,Renewable Electricity,S&P SmallCap 600
 CWK,Cushman & Wakefield plc,Real Estate,Real Estate Services,S&P SmallCap 600
 CWST,"Casella Waste Systems, Inc.",Industrials,Environmental & Facilities Services,S&P SmallCap 600
 CWT,California Water Service Group,Utilities,Water Utilities,S&P SmallCap 600
@@ -555,6 +552,7 @@ FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,S&P 500
 FOXF,Fox Factory,Consumer Discretionary,Automotive Parts & Equipment,S&P SmallCap 600
 FR,First Industrial Realty Trust,Real Estate,Industrial REITs,S&P MidCap 400
 FRPT,Freshpet,Consumer Staples,Packaged Foods & Meats,S&P SmallCap 600
+FRSH,Freshworks,Information Technology,Application Software,S&P SmallCap 600
 FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,S&P 500
 FSLR,First Solar,Information Technology,Semiconductors,S&P 500
 FSS,Federal Signal Corporation,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P SmallCap 600
@@ -786,7 +784,6 @@ LCII,LCI Industries,Consumer Discretionary,Automotive Parts & Equipment,S&P Smal
 LDOS,Leidos,Industrials,Diversified Support Services,S&P 500
 LEA,Lear,Consumer Discretionary,Automotive Parts & Equipment,S&P MidCap 400
 LECO,Lincoln Electric,Industrials,Industrial Machinery & Supplies & Components,S&P MidCap 400
-LEG,Leggett & Platt,Consumer Discretionary,Home Furnishings,S&P SmallCap 600
 LEN,Lennar,Consumer Discretionary,Homebuilding,S&P 500
 LEU,Centrus Energy Corp.,Energy,Coal & Consumable Fuels,S&P SmallCap 600
 LFST,Lifestance Health,Health Care,Health Care Services,S&P SmallCap 600
@@ -870,7 +867,7 @@ MHO,"M/I Homes, Inc.",Consumer Discretionary,Homebuilding,S&P SmallCap 600
 MIDD,Middleby,Industrials,Industrial Machinery & Supplies & Components,S&P MidCap 400
 MIR,"Mirion Technologies, Inc.",Information Technology,Electronic Equipment & Instruments,S&P SmallCap 600
 MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,S&P 500
-MKSI,MKS Instruments,Information Technology,Semiconductor Materials & Equipment,S&P MidCap 400
+MKSI,MKS Inc.[18],Information Technology,Semiconductor Materials & Equipment,S&P MidCap 400
 MKTX,MarketAxess,Financials,Financial Exchanges & Data,S&P SmallCap 600
 MLI,Mueller Industries,Industrials,Industrial Machinery & Supplies & Components,S&P MidCap 400
 MLKN,"MillerKnoll, Inc.",Industrials,Office Services & Supplies,S&P SmallCap 600
@@ -1024,7 +1021,7 @@ PANW,Palo Alto Networks,Information Technology,Systems Software,S&P 500
 PARR,"Par Pacific Holdings, Inc.",Energy,Oil & Gas Refining & Marketing,S&P SmallCap 600
 PATH,UiPath,Information Technology,Systems Software,S&P MidCap 400
 PATK,"Patrick Industries, Inc.",Consumer Discretionary,Automotive Parts & Equipment,S&P SmallCap 600
-PAYC,Paycom,Industrials,Human Resource & Employment Services,S&P SmallCap 600
+PAYC,Paycom,Industrials,Human Resource & Employment Services[25],S&P MidCap 400
 PAYO,Payoneer Global Inc.,Financials,Transaction & Payment Processing Services,S&P SmallCap 600
 PAYX,Paychex,Industrials,Human Resource & Employment Services,S&P 500
 PB,Prosperity Bancshares,Financials,Regional Banks,S&P MidCap 400
@@ -1057,7 +1054,7 @@ PHIN,"PHINIA, Inc.",Consumer Discretionary,Automotive Retail,S&P SmallCap 600
 PHM,PulteGroup,Consumer Discretionary,Homebuilding,S&P 500
 PI,"Impinj, Inc.",Information Technology,Electronic Equipment & Instruments,S&P SmallCap 600
 PII,Polaris,Consumer Discretionary,Leisure Products,S&P MidCap 400
-PINS,Pinterest,Communication Services,Interactive Home Entertainment,S&P MidCap 400
+PINS,Pinterest,Communication Services,Interactive Media & Services[26],S&P MidCap 400
 PIPR,Piper Sandler Companies,Financials,Investment Banking & Brokerage,S&P SmallCap 600
 PJT,"PJT Partners, Inc.",Financials,Investment Banking & Brokerage,S&P SmallCap 600
 PK,Park Hotels & Resorts,Real Estate,Hotel & Resort REITs,S&P MidCap 400
@@ -1143,8 +1140,10 @@ RGLD,Royal Gold,Materials,Gold,S&P MidCap 400
 RH,RH,Consumer Discretionary,Homefurnishing Retail,S&P MidCap 400
 RHI,Robert Half,Industrials,Human Resource & Employment Services,S&P SmallCap 600
 RHP,Ryman Hospitality Properties,Real Estate,Hotel & Resort REITs,S&P SmallCap 600
+RIG,Transocean,Energy,Oil & Gas Drilling[29],S&P MidCap 400
 RITM,Rithm Capital,Financials,Mortgage REITs,S&P SmallCap 600
 RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,S&P 500
+RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,S&P 500
 RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",S&P 500
 RLI,RLI Corp.,Financials,Property & Casualty Insurance,S&P MidCap 400
 RMBS,Rambus,Information Technology,Semiconductors,S&P MidCap 400
@@ -1169,7 +1168,8 @@ RSG,Republic Services,Industrials,Environmental & Facilities Services,S&P 500
 RSI,"Rush Street Interactive, Inc.",Consumer Discretionary,Casinos & Gaming,S&P SmallCap 600
 RTX,RTX Corporation,Industrials,Aerospace & Defense,S&P 500
 RUN,Sunrun,Industrials,Building Products,S&P SmallCap 600
-RUSHA,Rush Enterprises,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P SmallCap 600
+RUSHA,Rush Enterprises (Class A),Industrials,Construction Machinery & Heavy Transportation Equipment,S&P SmallCap 600
+RUSHB,Rush Enterprises (Class B),Industrials,Construction Machinery & Heavy Transportation Equipment,S&P SmallCap 600
 RVTY,Revvity,Health Care,Health Care Equipment,S&P 500
 RXO,"RXO, Inc.",Industrials,Cargo Ground Transportation,S&P SmallCap 600
 RYAN,Ryan Specialty,Financials,Insurance Brokers,S&P MidCap 400
@@ -1230,7 +1230,7 @@ SMG,Scotts Miracle-Gro Company,Materials,Fertilizers & Agricultural Chemicals,S&
 SMP,"Standard Motor Products, Inc.",Consumer Discretionary,Automotive Parts & Equipment,S&P SmallCap 600
 SMPL,Simply Good Foods Company,Consumer Staples,Packaged Foods & Meats,S&P SmallCap 600
 SMTC,Semtech,Information Technology,Semiconductors,S&P MidCap 400
-SN,SharkNinja,Consumer Discretionary,Household Appliances,S&P MidCap 400
+SN,SharkNinja,Consumer Discretionary,Household Appliances,S&P 500
 SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,S&P 500
 SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500
 SNDR,Schneider National,Industrials,Cargo Ground Transportation,S&P SmallCap 600
@@ -1282,14 +1282,13 @@ SYY,Sysco,Consumer Staples,Food Distributors,S&P 500
 T,AT&T,Communication Services,Integrated Telecommunication Services,S&P 500
 TALO,"Talos Energy, Inc.",Energy,Oil & Gas Exploration & Production,S&P SmallCap 600
 TBBK,"The Bancorp, Inc.",Financials,Regional Banks,S&P SmallCap 600
-TCBI,Texas Capital Bancshares,Financials,Regional Banks,S&P MidCap 400
 TDC,Teradata,Information Technology,IT Consulting & Other Services,S&P SmallCap 600
 TDG,TransDigm Group,Industrials,Aerospace & Defense,S&P 500
 TDS,"Telephone and Data Systems, Inc.",Communication Services,Integrated Telecommunication Services,S&P SmallCap 600
 TDW,"Tidewater, Inc.",Energy,Oil & Gas Equipment & Services,S&P SmallCap 600
 TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,S&P 500
-TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,S&P 500
 TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,S&P 500
+TENB,"Tenable, Inc.",Information Technology,Application Software,S&P SmallCap 600
 TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,S&P 500
 TEX,Terex,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P MidCap 400
 TFC,Truist Financial,Financials,Diversified Banks,S&P 500
@@ -1383,7 +1382,6 @@ UTL,Unitil Corporation,Utilities,Electric Utilities,S&P SmallCap 600
 UVV,Universal Corporation,Consumer Staples,Tobacco,S&P SmallCap 600
 V,Visa Inc.,Financials,Transaction & Payment Processing Services,S&P 500
 VAC,Marriott Vacations Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P SmallCap 600
-VAL,Valaris,Energy,Oil & Gas Drilling,S&P MidCap 400
 VC,Visteon,Consumer Discretionary,Automotive Parts & Equipment,S&P MidCap 400
 VCEL,Vericel,Health Care,Biotechnology,S&P SmallCap 600
 VCTR,"Victory Capital Holdings, Inc.",Financials,Asset Management & Custody Banks,S&P SmallCap 600
