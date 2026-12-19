@@ -14,7 +14,6 @@ ABM,"ABM Industries, Inc.",Industrials,Environmental & Facilities Services,S&P S
 ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P 500
 ABR,Arbor Realty Trust,Financials,Mortgage REITs,S&P SmallCap 600
 ABT,Abbott Laboratories,Health Care,Health Care Equipment,S&P 500
-ACA,"Arcosa, Inc.",Industrials,Construction & Engineering,S&P SmallCap 600
 ACAD,Acadia Pharmaceuticals,Health Care,Pharmaceuticals,S&P SmallCap 600
 ACGL,Arch Capital Group,Financials,Property & Casualty Insurance,S&P 500
 ACHC,Acadia Healthcare,Health Care,Health Care Facilities,S&P SmallCap 600
@@ -632,6 +631,7 @@ HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,S&P 500
 HE,"Hawaiian Electric Industries, Inc.",Utilities,Electric Utilities,S&P SmallCap 600
 HFWA,Heritage Financial Corporation,Financials,Regional Banks,S&P SmallCap 600
 HGV,Hilton Grand Vacations,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P MidCap 400
+HHH,Howard Hughes Holdings,Real Estate,Real Estate Development,S&P SmallCap 600
 HIG,Hartford (The),Financials,Property & Casualty Insurance,S&P 500
 HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,S&P 500
 HIMS,Hims & Hers Health,Health Care,Health Care Services,S&P MidCap 400
@@ -994,6 +994,7 @@ OKE,Oneok,Energy,Oil & Gas Storage & Transportation,S&P 500
 OKTA,"Okta, Inc.",Information Technology,Application Software,S&P 500
 OLED,Universal Display,Information Technology,Semiconductors,S&P MidCap 400
 OLLI,Ollie's Bargain Outlet,Consumer Discretionary,Broadline Retail,S&P MidCap 400
+OLN,Olin Corporation,Materials,Diversified Chemicals,S&P SmallCap 600
 OMC,Omnicom Group,Communication Services,Advertising,S&P 500
 OMCL,Omnicell,Health Care,Health Care Technology,S&P SmallCap 600
 ON,ON Semiconductor,Information Technology,Semiconductors,S&P 500
@@ -1113,7 +1114,6 @@ QCOM,Qualcomm,Information Technology,Semiconductors,S&P 500
 QDEL,QuidelOrtho,Health Care,Health Care Supplies,S&P SmallCap 600
 QLYS,Qualys,Information Technology,Systems Software,S&P MidCap 400
 QNST,"QuinStreet, Inc.",Communication Services,Interactive Media & Services,S&P SmallCap 600
-QRVO,Qorvo,Information Technology,Semiconductors,S&P SmallCap 600
 QTWO,"Q2 Holdings, Inc.",Information Technology,Application Software,S&P SmallCap 600
 R,Ryder,Industrials,Cargo Ground Transportation,S&P MidCap 400
 RAL,Ralliant Corp,Information Technology,Electronic Equipment & Instruments,S&P SmallCap 600
@@ -1339,6 +1339,7 @@ TTEK,Tetra Tech,Industrials,Construction & Engineering,S&P MidCap 400
 TTMI,TTM Technologies,Information Technology,Electronic Manufacturing Services,S&P MidCap 400
 TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,S&P 500
 TWLO,Twilio,Information Technology,Systems Software,S&P 500
+TXCP,Texas Capital Bancshares[35],Financials,Regional Banks,S&P MidCap 400
 TXN,Texas Instruments,Information Technology,Semiconductors,S&P 500
 TXNM,TXNM Energy,Utilities,Electric Utilities,S&P MidCap 400
 TXRH,Texas Roadhouse,Consumer Discretionary,Restaurants,S&P MidCap 400
@@ -1450,6 +1451,7 @@ WHD,"Cactus, Inc.",Energy,Oil & Gas Equipment & Services,S&P SmallCap 600
 WHR,Whirlpool Corporation,Consumer Discretionary,Household Appliances,S&P MidCap 400
 WINA,Winmark,Consumer Discretionary,Other Specialty Retail,S&P SmallCap 600
 WING,Wingstop,Consumer Discretionary,Restaurants,S&P MidCap 400
+WK,Workiva,Information Technology,Application Software,S&P SmallCap 600
 WKC,World Kinect Corporation,Energy,Oil & Gas Refining & Marketing,S&P SmallCap 600
 WLK,Westlake Corporation,Materials,Specialty Chemicals,S&P MidCap 400
 WLY,John Wiley & Sons,Communication Services,Publishing,S&P SmallCap 600
